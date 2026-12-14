@@ -154,6 +154,15 @@
 
 <ul>
     <li>
+        <h4><a href="https://github.com/LoesssLR/FP_CVE-2025-3248" target="_blank">CVE-2025-3248 — Langflow RCE
+                Lab</a></h4>
+        <p><strong>Description:</strong> Isolated lab reproducing the unauthenticated remote code execution in
+            Langflow &lt; 1.3.0 (CWE-306). Dockerized Nginx reverse proxy with switchable vuln/WAF/patched modes,
+            custom exploit, lateral movement to an internal vault over an isolated network, and an AWS deployment
+            runbook.</p>
+    </li>
+    <br>
+    <li>
         <h4><a href="https://github.com/LoesssLR/Cybersecurity-Ransomware-Detection-Lab" target="_blank">Cybersecurity
                 Ransomware Detection Lab</a></h4>
         <p><strong>Description:</strong> Heuristic ransomware simulation and autonomous containment engine analyzing
