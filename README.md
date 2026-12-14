@@ -35,6 +35,43 @@
 
 <h3 align="center">Tech Stack.</h3>
 
+<h3 align="left">Security & Networking.</h3>
+<div align="left">
+    <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white" alt="Nmap" />
+    <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"
+        alt="Wireshark" />
+    <img src="https://img.shields.io/badge/NetworkMiner-6CBB3C?style=for-the-badge&logoColor=white"
+        alt="NetworkMiner" />
+    <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white"
+        alt="VirusTotal" />
+    <img src="https://img.shields.io/badge/SQLmap-000000?style=for-the-badge&logoColor=white" alt="SQLmap" />
+    <img src="https://img.shields.io/badge/Hydra-ED6D20?style=for-the-badge&logoColor=white" alt="Hydra" />
+    <br>
+    <img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white"
+        alt="OpenSSL" />
+    <img src="https://img.shields.io/badge/IPTables-FF3030?style=for-the-badge&logoColor=white" alt="IPTables" />
+    <img src="https://img.shields.io/badge/Fail2Ban-22B500?style=for-the-badge&logoColor=white" alt="Fail2Ban" />
+    <img src="https://img.shields.io/badge/Sysmon-2476C0?style=for-the-badge&logoColor=white" alt="Sysmon" />
+    <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white"
+        alt="Apache" />
+    <img src="https://img.shields.io/badge/FileZilla-BF0000?style=for-the-badge&logo=filezilla&logoColor=white"
+        alt="FileZilla" />
+    <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"
+        alt="PowerShell" />
+    <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"
+        alt="Bash" />
+</div>
+
+<h3 align="left">Operating Systems & Virtualization.</h3>
+<div align="left">
+    <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"
+        alt="Ubuntu" />
+    <img src="https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white"
+        alt="Kali Linux" />
+    <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"
+        alt="VirtualBox" />
+</div>
+
 <h3 align="left">Programming Languages.</h3>
 <div align="left">
     <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"
@@ -102,43 +139,6 @@
         alt="Docker" />
     <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"
         alt="GraphQL" />
-</div>
-
-<h3 align="left">Operating Systems & Virtualization.</h3>
-<div align="left">
-    <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"
-        alt="Ubuntu" />
-    <img src="https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white"
-        alt="Kali Linux" />
-    <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"
-        alt="VirtualBox" />
-</div>
-
-<h3 align="left">Security & Networking.</h3>
-<div align="left">
-    <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logoColor=white" alt="Nmap" />
-    <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"
-        alt="Wireshark" />
-    <img src="https://img.shields.io/badge/NetworkMiner-6CBB3C?style=for-the-badge&logoColor=white"
-        alt="NetworkMiner" />
-    <img src="https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white"
-        alt="VirusTotal" />
-    <img src="https://img.shields.io/badge/SQLmap-000000?style=for-the-badge&logoColor=white" alt="SQLmap" />
-    <img src="https://img.shields.io/badge/Hydra-ED6D20?style=for-the-badge&logoColor=white" alt="Hydra" />
-    <br>
-    <img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white"
-        alt="OpenSSL" />
-    <img src="https://img.shields.io/badge/IPTables-FF3030?style=for-the-badge&logoColor=white" alt="IPTables" />
-    <img src="https://img.shields.io/badge/Fail2Ban-22B500?style=for-the-badge&logoColor=white" alt="Fail2Ban" />
-    <img src="https://img.shields.io/badge/Sysmon-2476C0?style=for-the-badge&logoColor=white" alt="Sysmon" />
-    <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white"
-        alt="Apache" />
-    <img src="https://img.shields.io/badge/FileZilla-BF0000?style=for-the-badge&logo=filezilla&logoColor=white"
-        alt="FileZilla" />
-    <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"
-        alt="PowerShell" />
-    <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"
-        alt="Bash" />
 </div>
 
 <br>
