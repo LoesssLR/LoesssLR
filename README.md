@@ -8,11 +8,11 @@
 
 <p align="center">
     <img
-        src="https://readme-typing-svg.demolab.com?font=ROBOT&duration=4000&size=20&color=39FF14&center=true&vCenter=true&width=900&lines=%3E+Cybersecurity+%26+Network+Enthusiast+%7C+Software+%26+Systems+Background.">
+        src="https://readme-typing-svg.demolab.com?font=ROBOT&duration=4000&size=20&color=39FF14&center=true&vCenter=true&width=900&lines=%3E+Security+%26+Networks+%7C+Blue+Team%2C+SOC+%26+Cloud+Defense">
 </p>
 
 <p align="center">
-    Passionate about learning and continuous improvement through hands-on experience.
+    Final-stage IT Engineering student at UTN, Costa Rica, focused on detection, incident response, and host hardening.
     <br>
     2027 Goal: Grow in Blue Team &amp; SOC — expand my home lab, earn certifications, and document real defensive security projects.
 </p>
@@ -177,8 +177,7 @@
     </li>
     <br>
     <li>
-        <h4><a href="https://github.com/LoesssLR/Linux-C2-Egress-Hardening" target="_blank">Linux C2 Egress
-                Hardening</a></h4>
+        <h4><a href="https://github.com/LoesssLR/Linux-C2-Egress-Hardening" target="_blank">Adversary Emulation: Egress C2 &amp; Host Hardening Lab</a></h4>
         <p><strong>Description:</strong> Adversary emulation and Linux host hardening lab: egress filtering controls,
             live socket auditing, and /proc memory triage against a C2 reverse shell.</p>
     </li>
@@ -200,25 +199,20 @@
 
 <ul>
     <li>
-        <h4><a href="https://www.alejandrolopez.dev/" target="_blank">Professional Developer Web Portfolio</a></h4>
-        <p><strong>Description:</strong> High-performance professional web portfolio engineered as a Single Page
-            Application (SPA) with a clean, scalable architecture. It features a minimalist premium design, dynamic
-            bilingual support, seamless dark/light mode integration, and cinematic scroll animations.</p>
+        <h4><a href="https://www.alejandrolopez.dev/" target="_blank">Professional Web Portfolio</a></h4>
+        <p><strong>Description:</strong> Bilingual (EN/ES) portfolio presenting my security labs, software projects,
+            and résumé. Built as a Single Page Application with a clear separation between data and UI.</p>
         <p>
             <strong>Technologies used:</strong><br>
             <code>React 19</code>, <code>TypeScript</code>, <code>Tailwind CSS</code>, <code>Vite</code>,
-            <code>GSAP</code>, <code>React Router DOM v7</code>, <code>Vitest</code>.
+            <code>React Router DOM v7</code>, <code>Vitest</code>.
         </p>
         <p><strong>Key features:</strong></p>
         <ul>
-            <li><strong>Premium Design</strong> with cinematic effects, scroll motion, and micro-interactions
-                orchestrated via <strong>GSAP</strong>.</li>
-            <li>Innovative <strong>Developer Mode</strong> featuring a custom JSON viewer that transfers the visual
-                UI into an expandable data tree.</li>
-            <li>Strict <strong>Separation of Concerns</strong> (Data vs. UI) ensuring highly scalable and
-                maintainable code.</li>
-            <li>Robust <strong>Automated Testing</strong> suite built with Vitest and Husky.</li>
-            <li>Serverless contact form processing seamlessly integrated with <strong>EmailJS</strong>.</li>
+            <li><strong>Localized routes</strong> and content in English and Spanish, with dark and light themes.</li>
+            <li>Strict <strong>Content Security Policy</strong> and security headers in production.</li>
+            <li><strong>Automated tests</strong> with Vitest, run before each commit with Husky.</li>
+            <li>Built-in résumé viewer and a contact form integrated with <strong>EmailJS</strong>.</li>
         </ul>
     </li>
     <br>
@@ -282,7 +276,7 @@
     </li>
     <br>
     <li>
-        <h4><a href="https://kalova-898bf.web.app/" target="_blank">Kalova — Digital Ecosystem and Serverless Web
+        <h4><a href="https://muralesydisenobykora.space/" target="_blank">Kora — Digital Ecosystem and Serverless Web
                 Platform</a></h4>
         <p><strong>Description:</strong> Custom hybrid web platform designed for a wall art and decorative
             products brand. The system unifies end-to-end a conversion-focused public digital catalog, an
